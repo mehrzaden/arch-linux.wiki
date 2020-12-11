@@ -131,7 +131,7 @@ exit
 
 12.reboot system 
 
-reboot
+'reboot'
 
 
 
